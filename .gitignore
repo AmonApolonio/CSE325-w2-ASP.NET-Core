@@ -1,0 +1,50 @@
+# .gitignore for ASP.NET Core (MVC) project
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Visual Studio Code
+.vscode/
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Logs
+*.log
+
+# Publish output
+wwwroot/dist/
+wwwroot/node_modules/
+
+# Rider
+.idea/
+*.sln.iml
+
+# Others
+*.dbmdl
+*.bak
+*.backup
+*.swp
+*.tmp
+*.tmp.*
+
+# Azure Pipelines
+*.azure-pipelines.yml
+
+# npm packages
+node_modules/
+
+# Static web assets
+**/MvcMovie.staticwebassets.*
+**/staticwebassets/
+**/scopedcss/
