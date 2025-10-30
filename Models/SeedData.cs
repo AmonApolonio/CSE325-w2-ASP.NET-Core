@@ -51,6 +51,31 @@ public static class SeedData
                     Genre = "Western",
                     Rating = "R",
                     Price = 3.99M
+                },
+                // I added my favorite movies
+                new Movie
+                {
+                    Title = "Forrest Gump",
+                    ReleaseDate = DateTime.Parse("1994-7-6"),
+                    Genre = "Drama",
+                    Rating = "PG-13",
+                    Price = 10.99M
+                },
+                new Movie
+                {
+                    Title = "The Lord of the Rings: The Fellowship of the Ring",
+                    ReleaseDate = DateTime.Parse("2001-12-19"),
+                    Genre = "Fantasy",
+                    Rating = "PG-13",
+                    Price = 12.99M
+                },
+                new Movie
+                {
+                    Title = "Kimi no Na Wa",
+                    ReleaseDate = DateTime.Parse("2016-8-26"),
+                    Genre = "Animation",
+                    Rating = "PG",
+                    Price = 11.99M
                 }
             );
             context.SaveChanges();
